@@ -24,11 +24,16 @@ objc_library(
     name = "WiFiCommonTestsLib",
     testonly = True,
     srcs = [
+        "GNCFakeNWConnection.m",
         "GNCIPAddressTest.mm",
+        "GNCNWConnectionImplTest.m",
         "GNCNWFrameworkServerSocketTest.m",
         "GNCNWFrameworkSocketTest.m",
         "GNCNWFrameworkTest.m",
         "GNCNWParametersTest.m",
+    ],
+    hdrs = [
+        "GNCFakeNWConnection.h",
     ],
     deps = [
         "//internal/platform/implementation/apple/Mediums/WiFiCommon",
